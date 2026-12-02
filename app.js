@@ -212,7 +212,7 @@
     else if (d < 1) ayuda.textContent = "Las puertas se irán abriendo una cada mañana de diciembre";
     else if (d >= 24 && !abiertas.includes(24)) ayuda.textContent = "Toca el regalo dorado: es el gran final";
     else if (d <= 24 && !abiertas.includes(d)) ayuda.textContent = "Toca la caja de hoy para ver lo que hay dentro";
-    else if (d < 24) ayuda.textContent = "Mañana te espera otra sorpresa 💛";
+    else if (d < 24) ayuda.textContent = "Mañana te espera otra sorpresa ❤️‍🩹";
     else ayuda.textContent = "Puedes volver a abrir cualquier puerta cuando quieras";
     $("#verTodo").hidden = !(abiertas.includes(24) && desbloqueado(24));
   }
